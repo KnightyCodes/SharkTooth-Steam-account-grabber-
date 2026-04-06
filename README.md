@@ -1,1 +1,3 @@
-# SharkTooth-Steam-account-grabber-
+  - Thanks for using my project !! :D
+  - Enjoy it as much as you can but be carefull because this is not legal and I am not responsible for any account        stolen or lost !!
+  - This is just a troll project sorry :d. BUT NOT SORRY BECAUSE STEALING ACCOUNT IS BAD AND SHOULD NOT BE ACCEPTABLE     !! :C
